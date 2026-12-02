@@ -1966,13 +1966,22 @@ function HH.DropLine(entry)
         local ends = FormatEnd(HH.CalTable(entry.finish))
         label = Color("33FF33", "Now: ") .. Color(SOFT, "Twitch Drop, " .. drop.name .. (ends and (", ends " .. ends) or ""))
     else
-        label = Color("FFD100", "Starts " .. (FormatEnd(HH.CalTable(entry.start)) or "soon") .. ": ") .. Color(SOFT, "Twitch Drop, " .. drop.name)
+        local ends = FormatEnd(HH.CalTable(entry.finish))
+        label = Color("FFD100", "Starts " .. (FormatEnd(HH.CalTable(entry.start)) or "soon") .. ": ")
+            .. Color(SOFT, "Twitch Drop, " .. drop.name .. (ends and (", until " .. ends) or ""))
     end
     return {
         text = label,
         tooltip = function(tt)
             tt:AddLine("Twitch Drop: " .. drop.name, Hex(DEFAULT_COLORS.main))
             if drop.kind then tt:AddLine(drop.kind, 0.72, 0.68, 0.61) end
+            -- The dates are what people look for, so they stand out in bright green
+            local startText, endText = FormatEnd(HH.CalTable(entry.start)), FormatEnd(HH.CalTable(entry.finish))
+            if entry.on and endText then
+                tt:AddLine("Ends " .. endText, 0.2, 1, 0.2, true)
+            elseif startText and endText then
+                tt:AddLine(startText .. " to " .. endText, 0.2, 1, 0.2, true)
+            end
             tt:AddLine(" ")
             tt:AddLine(("Watch %d hours of World of Warcraft on Twitch while the drop is on, on any channel with drops enabled."):format(drop.hours), 1, 1, 1, true)
             tt:AddLine(" ")

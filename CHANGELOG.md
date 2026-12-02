@@ -1,5 +1,10 @@
 # Holiday Herald
 
+## v1.6.23
+
+### Changed
+- The Twitch Drop line now shows when the drop ends before it starts too ("..., until Dec 29 at 10:00 AM"). The hover shows the whole window in bright green right under the title.
+
 ## v1.6.22
 
 ### Fixed
