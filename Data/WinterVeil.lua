@@ -24,10 +24,13 @@ HH.Holidays.WinterVeil = {
 
     achievements = {
         { achievement = 42192, name = "Snowball Fight!" },
+        { achievement = 64174, name = "Bow Go" },
+        { achievement = 64175, name = "Let's Put A Bow On It" },
     },
 
     mounts = {
         { item = 128671, name = "Minion of Grumpus", cost = "Savage Gift (Merry Supplies, very rare)" },
+        { item = 287092, name = "Winterrrgl's Pine-Powered Candy Cane Contraption", cost = "The Abominable Greench (daily quest)" },
     },
 
     -- Many of these come from the Stolen Present (the Greench daily) or past years' gifts
@@ -63,6 +66,19 @@ HH.Holidays.WinterVeil = {
         { item = 209859, name = "Festive Trans-Dimensional Bird Whistle", cost = "Stolen Present" },
         { item = 108635, name = "Crashin' Thrashin' Killdozer Controller", cost = "5 Merry Supplies" },
         { item = 17712,  name = "Winter Veil Disguise Kit",          cost = "Mailed after the Greench quests" },
+        -- Past years' gifts and toy-vendor toys
+        { item = 191925, name = "Falling Star Flinger",              cost = "2022 gift" },
+        { item = 191937, name = "Falling Star Catcher",              cost = "2022 gift" },
+        { item = 208825, name = "Junior Timekeeper's Racing Belt",   cost = "2023 gift" },
+        { item = 218310, name = "Box of Puntables",                  cost = "2024 gift" },
+        { item = 286660, name = "Throw Bow",                         cost = "2026 gift" },
+        { item = 188680, name = "Winter Veil Chorus Book",           cost = "52 copper, Smokywood Pastures vendors" },
+        { item = 46725,  name = "Red Rider Air Rifle",               cost = "Toy vendors, from 1g 60s" },
+        { item = 54438,  name = "Tiny Blue Ragdoll",                 cost = "Stolen Present or toy vendors (10g)" },
+        { item = 54437,  name = "Tiny Green Ragdoll",                cost = "Stolen Present or toy vendors (10g)" },
+        { item = 44606,  name = "Toy Train Set",                     cost = "Stolen Present or toy vendors (250g)" },
+        { item = 45057,  name = "Wind-Up Train Wrecker",             cost = "Stolen Present or toy vendors (250g)" },
+        { item = 54343,  name = "Blue Crashin' Thrashin' Racer Controller", cost = "Stolen Present or toy vendors (40g)" },
     },
 
     pets = {
@@ -76,6 +92,9 @@ HH.Holidays.WinterVeil = {
         { item = 21305,  name = "Red Helper Box",             cost = "Gaily Wrapped Present" },
         { item = 21308,  name = "Jingling Bell",              cost = "Gaily Wrapped Present" },
         { item = 21309,  name = "Snowman Kit",                cost = "Gaily Wrapped Present" },
+        { item = 232531, name = "Grunch",                     cost = "Stolen Present, or the Auction House (cageable)" },
+        { item = 232653, name = "Portentous Present",         cost = "Winter Veil (only one allowed, can't be traded)" },
+        { item = 286661, name = "Petite Snow Buddy",          cost = "2026" },
     },
 
     transmog = {
@@ -94,11 +113,31 @@ HH.Holidays.WinterVeil = {
         { item = 139299, name = "Finely-Tailored Red Holiday Hat",   note = "Rare drop from hat-wearing dungeon bosses" },
         { item = 21525,  name = "Green Winter Hat", note = "Rare drop from hat-wearing dungeon bosses" },
         { item = 21524,  name = "Red Winter Hat",   note = "Rare drop from hat-wearing dungeon bosses" },
+        { item = 210656, name = "Winter Veil Socks",                note = "2023 gift" },
+        { item = 117371, name = "Miniature Winter Veil Tree",       note = "Stolen Present" },
     },
 
     reminders = {
         { item = 210432, kind = "drake", unlockQuest = 78371, name = "Highland Drake: Winter Veil Armor", cost = "Stolen Present" },
+        { item = 128649, kind = "reminder", name = "Illusion: Winter's Grasp",      cost = "Smokywood Pastures Special Gift or Stolen Present" },
+        { item = 118572, kind = "reminder", name = "Illusion: Flames of Ragnaros",  cost = "Smokywood Pastures Special Gift or Stolen Present (very rare)" },
+        { item = 218308, kind = "reminder", name = "Winter Veil Cracker",           cost = "2024 gift" },
+        { item = 174865, kind = "reminder", name = "A Tiny Winter Hat (Pepe costume)", cost = "Talk to Pepe in Orgrimmar or Ironforge" },
     },
+
+    -- Housing decor. Ownership can't be read yet, so the card shows how many pieces there are
+    -- and lists them on hover. IDs and prices checked in game on both decor vendors (Dec 2026).
+    decor = {
+        { item = 265636, name = "Sparsely Decorated Winter Veil Pine Tree", cost = "500g" },
+        { item = 287997, name = "Strand of Winter Veil Lights",             cost = "200g" },
+        { item = 288005, name = "Stitched Winter Veil Stocking",            cost = "200g" },
+        { item = 287995, name = "Gift Bow",                                 cost = "100g" },
+        { item = 288019, name = "Small Green Wrapped Gift",                 cost = "200g" },
+        { item = 288014, name = "Gilded Red Wrapped Gift",                  cost = "200g" },
+        { item = 288003, name = "Large White Winter Veil Gift",             cost = "200g" },
+        { item = 288499, name = "Festive Red Candle",                       cost = "100g" },
+    },
+    decorNote = "Where to buy: Jolli Maxiboom (in a hut by the holiday hub in Razorwind Shores, 52.4, 54.4) and Holly Twinklebright (by the holiday hub in Founder's Point, 54.3, 32.7). They sell the same pieces.",
 
     -- Two shopping lines: the treats themselves, and what you need to bake the cookies
     shoppingLists = {
@@ -166,6 +205,9 @@ HH.Holidays.WinterVeil = {
                 " ",
                 "#Where",
                 "Old Hillsbrad Foothills is a dungeon in the Caverns of Time. Once you zone in, find the reindeer at 35.2, 37.3. Keep the outfit on or it disappears.",
+                " ",
+                "#Red nose",
+                "A special, even more festive reindeer with a red nose can spawn instead. You may need to reset the dungeon a few times to get it. Both kinds are permanent pets once tamed.",
             },
         },
     },
@@ -180,11 +222,6 @@ HH.Holidays.WinterVeil = {
             teaser = "Secret: look closely at the snow globes...",
             reveal = "Step into the snow globes in Ironforge and Orgrimmar to turn into a gnome and fly around inside. "
                   .. "Sometimes a Globe Yeti battle pet spawns in there, and it's the only way to get one.",
-        },
-        {
-            teaser = "Hunters: one reindeer has a special nose...",
-            reveal = "The red-nosed Dreaming Festive Reindeer is a rarer random spawn. Reset the dungeon to reroll "
-                  .. "until you get it. Both versions are permanent pets once tamed.",
         },
         {
             teaser = "Secret: even a cosmic villain gets festive...",
