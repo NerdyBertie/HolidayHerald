@@ -1,5 +1,19 @@
 # Holiday Herald
 
+## v1.6.24
+
+### New
+- Feast of Winter Veil: the new housing decor from the holiday decor vendors (eight pieces), with where to buy it.
+- Winter Veil toys from past years: Falling Star Flinger and Catcher, Junior Timekeeper's Racing Belt, Box of Puntables, Winter Veil Chorus Book, Red Rider Air Rifle, the Tiny Blue and Green Ragdolls, Toy Train Set, Wind-Up Train Wrecker, and the Blue Crashin' Thrashin' Racer Controller.
+- Pets: Grunch and Portentous Present.
+- Transmog: Winter Veil Socks and the Miniature Winter Veil Tree.
+- Also look for: the two Winter Veil weapon illusions, the Winter Veil Cracker, and Pepe's Tiny Winter Hat.
+- The 2026 Winter Veil gift (Throw Bow) and the Petite Snow Buddy pet, plus the Bow Go and Let's Put A Bow On It achievements.
+- The Winterrrgl's Pine-Powered Candy Cane Contraption mount from the Abominable Greench.
+
+### Changed
+- Hunters: the red-nosed reindeer tip now lives in the Dreaming Festive Reindeer hover instead of being a separate secret.
+
 ## v1.6.23
 
 ### Changed
