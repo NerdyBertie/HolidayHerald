@@ -26,6 +26,14 @@ HH.Holidays.WinterVeil = {
         { achievement = 42192, name = "Snowball Fight!" },
         { achievement = 64174, name = "Bow Go" },
         { achievement = 64175, name = "Let's Put A Bow On It" },
+        -- Neighborhood tree defense and daily gifts (IDs read in game, Dec 2026)
+        { achievement = 64372, name = "Tree-fense" },
+        { achievement = 64369, name = "Sockin' Around the Winter Veil Tree" },
+        { achievement = 64368, name = "That's Not For You" },
+        { achievement = 64370, name = "Season's Beatings" },
+        { achievement = 64371, name = "Candy Cane Brigade" },
+        { achievement = 64367, name = "Bells Will Be Ringing" },
+        { achievement = 62502, name = "Master of Merry Mayhem" },
     },
 
     mounts = {
@@ -57,6 +65,7 @@ HH.Holidays.WinterVeil = {
         { item = 104318, name = "Crashin' Thrashin' Flyer Controller",    cost = "Stolen Present" },
         { item = 37710,  name = "Crashin' Thrashin' Racer Controller",    cost = "Stolen Present" },
         { item = 46709,  name = "MiniZep Controller",                cost = "Stolen Present" },
+        { item = 104324, name = "Foot Ball",                         cost = "Stolen Present" },
         { item = 90888,  name = "Special Edition Foot Ball",         cost = "Stolen Present" },
         { item = 90883,  name = "The Pigskin",                       cost = "Stolen Present" },
         { item = 116692, name = "Fuzzy Green Lounge Cushion",        cost = "Stolen Present" },
@@ -115,6 +124,10 @@ HH.Holidays.WinterVeil = {
         { item = 21524,  name = "Red Winter Hat",   note = "Rare drop from hat-wearing dungeon bosses" },
         { item = 210656, name = "Winter Veil Socks",                note = "2023 gift" },
         { item = 117371, name = "Miniature Winter Veil Tree",       note = "Stolen Present" },
+        -- Sold by the Winter Veil vendors for Enchanted Snowflakes (checked in game, Dec 2026)
+        { item = 287058, group = "For Enchanted Snowflakes", name = "Wearable Winter Veil Wreath", price = 25, cost = "25 Enchanted Snowflakes",
+          note = "A back cosmetic." },
+        { item = 288629, kind = "ensemble", group = "For Enchanted Snowflakes", name = "Ensemble: Red-and-Greench Sweatsuit", price = 40, cost = "40 Enchanted Snowflakes" },
     },
 
     reminders = {
@@ -123,21 +136,62 @@ HH.Holidays.WinterVeil = {
         { item = 118572, kind = "reminder", name = "Illusion: Flames of Ragnaros",  cost = "Smokywood Pastures Special Gift or Stolen Present (very rare)" },
         { item = 218308, kind = "reminder", name = "Winter Veil Cracker",           cost = "2024 gift" },
         { item = 174865, kind = "reminder", name = "A Tiny Winter Hat (Pepe costume)", cost = "Talk to Pepe in Orgrimmar or Ironforge" },
+        { item = 219291, kind = "reminder", name = "Puntable Rotten Little Helper and Puntable Baby Greench", cost = "Rare finds in the Stolen Present",
+          note = "They add new creatures to your Box of Puntables." },
     },
 
-    -- Housing decor. Ownership can't be read yet, so the card shows how many pieces there are
-    -- and lists them on hover. IDs and prices checked in game on both decor vendors (Dec 2026).
+    -- Housing decor. The card counts the pieces you own (storage, waiting to be claimed, or placed).
+    -- Eight pieces are sold for gold by the permanent decor vendors, and sixteen for Enchanted
+    -- Snowflakes by the Winter Veil vendors. IDs and prices checked in game, Dec 2026.
     decor = {
-        { item = 265636, name = "Sparsely Decorated Winter Veil Pine Tree", cost = "500g" },
-        { item = 287997, name = "Strand of Winter Veil Lights",             cost = "200g" },
-        { item = 288005, name = "Stitched Winter Veil Stocking",            cost = "200g" },
-        { item = 287995, name = "Gift Bow",                                 cost = "100g" },
-        { item = 288019, name = "Small Green Wrapped Gift",                 cost = "200g" },
-        { item = 288014, name = "Gilded Red Wrapped Gift",                  cost = "200g" },
-        { item = 288003, name = "Large White Winter Veil Gift",             cost = "200g" },
-        { item = 288499, name = "Festive Red Candle",                       cost = "100g" },
+        -- Sold for gold
+        { item = 265636, group = "For gold", name = "Sparsely Decorated Winter Veil Pine Tree", cost = "500g" },
+        { item = 287997, group = "For gold", name = "Strand of Winter Veil Lights",             cost = "200g" },
+        { item = 288005, group = "For gold", name = "Stitched Winter Veil Stocking",            cost = "200g" },
+        { item = 287995, group = "For gold", name = "Gift Bow",                                 cost = "100g" },
+        { item = 288019, group = "For gold", name = "Small Green Wrapped Gift",                 cost = "200g" },
+        { item = 288014, group = "For gold", name = "Gilded Red Wrapped Gift",                  cost = "200g" },
+        { item = 288003, group = "For gold", name = "Large White Winter Veil Gift",             cost = "200g" },
+        { item = 288499, group = "For gold", name = "Festive Red Candle",                       cost = "100g" },
+        -- Sold for Enchanted Snowflakes
+        { item = 288048, group = "For Enchanted Snowflakes", name = "Ornate Winter Sled",                price = 75, cost = "75 Enchanted Snowflakes" },
+        { item = 265635, group = "For Enchanted Snowflakes", name = "Pristine Winter Veil Pine Tree",    price = 40, cost = "40 Enchanted Snowflakes" },
+        { item = 265637, group = "For Enchanted Snowflakes", name = "Star-Touched Winter Veil Pine Tree", price = 40, cost = "40 Enchanted Snowflakes" },
+        { item = 288000, group = "For Enchanted Snowflakes", name = "Long Strand of Winter Veil Lights", price = 40, cost = "40 Enchanted Snowflakes" },
+        { item = 288042, group = "For Enchanted Snowflakes", name = "Candy Cane Rope Pole",             price = 20, cost = "20 Enchanted Snowflakes" },
+        { item = 288044, group = "For Enchanted Snowflakes", name = "Candy Cane Rope Line",             price = 20, cost = "20 Enchanted Snowflakes" },
+        { item = 288050, group = "For Enchanted Snowflakes", name = "Winter Veil Wreath",                price = 20, cost = "20 Enchanted Snowflakes" },
+        { item = 288007, group = "For Enchanted Snowflakes", name = "Small Candy Cane",                  price = 10, cost = "10 Enchanted Snowflakes" },
+        { item = 288010, group = "For Enchanted Snowflakes", name = "Small Green Winter Veil Gift",      price = 10, cost = "10 Enchanted Snowflakes" },
+        { item = 288012, group = "For Enchanted Snowflakes", name = "Large Red Winter Veil Gift",        price = 10, cost = "10 Enchanted Snowflakes" },
+        { item = 288017, group = "For Enchanted Snowflakes", name = "Small Red Winter Veil Gift",        price = 10, cost = "10 Enchanted Snowflakes" },
+        { item = 288046, group = "For Enchanted Snowflakes", name = "Striped Winter Veil Stocking",      price = 10, cost = "10 Enchanted Snowflakes" },
+        { item = 288055, group = "For Enchanted Snowflakes", name = "Gilded Black Wrapped Gift",         price = 10, cost = "10 Enchanted Snowflakes" },
+        { item = 288057, group = "For Enchanted Snowflakes", name = "Gilded Black Gift Box",             price = 10, cost = "10 Enchanted Snowflakes" },
+        { item = 288059, group = "For Enchanted Snowflakes", name = "Purple Gift Bow",                   price = 10, cost = "10 Enchanted Snowflakes" },
+        { item = 288063, group = "For Enchanted Snowflakes", name = "Winter Veil Mistletoe",             price = 10, cost = "10 Enchanted Snowflakes" },
     },
-    decorNote = "Where to buy: Jolli Maxiboom (in a hut by the holiday hub in Razorwind Shores, 52.4, 54.4) and Holly Twinklebright (by the holiday hub in Founder's Point, 54.3, 32.7). They sell the same pieces.",
+    decorNote = "Gold: Jolli Maxiboom (in a hut by the holiday hub in Razorwind Shores, 52.4, 54.4) and Holly Twinklebright (by the holiday hub in Founder's Point, 54.3, 32.7) keep their shop all year. "
+             .. "Enchanted Snowflakes: during Winter Veil, Roz Copperpinch (Razorwind Shores), Burlee Jinglepocket (Founder's Point), T.J. Jinglepocket (Ironforge), and Max Copperpinch (Orgrimmar) sell the other pieces, the same stock at each.",
+
+    -- Holiday currency: entries with price = N add up into "Enchanted Snowflakes for the rest"
+    currency = { item = 264162, name = "Enchanted Snowflakes",
+        note = "Counts one of each thing you don't have yet. Prices from the Winter Veil vendors (Dec 2026)." },
+
+    -- HandyNotes map pins (only shown with HandyNotes installed, while Winter Veil is on).
+    -- The hub is the same spot as Hallow's End; coordinates from Roberta in game.
+    pins = {
+        { map = 2352, x = 53.9, y = 33.8, title = "Winter Veil neighborhood hub",
+          note = {
+              "Winter Veil quests and the daily gift activities (the Carolers and the sleigh ride) are around the hub.",
+              "Enchanted Snowflakes from the neighborhood quests buy holiday decor and cosmetics.",
+          } },
+        { map = 2351, x = 51.8, y = 54.2, title = "Winter Veil neighborhood hub",
+          note = {
+              "Winter Veil quests and the daily gift activities (the Carolers and the sleigh ride) are around the hub.",
+              "Enchanted Snowflakes from the neighborhood quests buy holiday decor and cosmetics.",
+          } },
+    },
 
     -- Two shopping lines: the treats themselves, and what you need to bake the cookies
     shoppingLists = {
@@ -193,6 +247,32 @@ HH.Holidays.WinterVeil = {
             "#Cooking",
             "The Winter Veil Gourmet (part of Merrymaker) needs Hot Apple Cider, which takes Classic Cooking 300. Cooks get the recipe in the mail, or buy it from a Smokywood Pastures vendor.",
         },
+    },
+
+    moreTips = {
+        { short = "Neighborhood quests give Enchanted Snowflakes for holiday decor.",
+          title = "Enchanted Snowflakes",
+          hover = {
+              "#Where they come from",
+              "The Winter Veil quests in your neighborhood. Guardian of the Tree and Tree-fense! give 20 once each, and every day there are four gift quests worth 10 Enchanted Snowflakes and 20 Voidlight Marl each.",
+              "Enchanted Snowflakes are items in your bags, shared by your whole Warband.",
+              " ",
+              "#The four daily gifts",
+              "A Musical Gift: stand in the gold circle in front of the Carolers and ring the bell the prompt asks for. When the Holiday Cheer bar fills, the gift appears next to the Carolers. It's easy to miss, so check your map for the quest marker.",
+              "A Slightly Jostled Gift: ride the sleigh at the hub.",
+              "A Wintery Fresh Gift: click a Candy Cane Gift Dispenser and give candy canes to residents.",
+              "A Slightly Damp Gift: step into the Snowglobe.",
+              " ",
+              "#Spend them",
+              "The Winter Veil vendors sell decor, a wreath you can wear, and the Red-and-Greench Sweatsuit ensemble. Hover Housing decor to see every piece and its price.",
+          } },
+        { short = "Tree defense: protect the neighborhood trees with a group.",
+          title = "Tree defense",
+          hover = {
+              "#Tree defense",
+              "Every 30 minutes you can protect the two neighborhood trees. Bring a group: the more presents left under the trees at the end, the bigger the rewards.",
+              "Afterwards, turn in the quest at the tree to Joanna (Razorwind Shores) or Zigzi (Founder's Point). Retrieved Crumpled Present gives 20 Enchanted Snowflakes and 20 Voidlight Marl.",
+          } },
     },
 
     classLines = {
