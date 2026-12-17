@@ -1,5 +1,20 @@
 # Holiday Herald
 
+## v1.6.25
+
+### New
+- Feast of Winter Veil: the sixteen new decor pieces sold by the Winter Veil vendors for Enchanted Snowflakes, in their own group next to the eight sold for gold. Also the Wearable Winter Veil Wreath and the Red-and-Greench Sweatsuit ensemble.
+- A new "Enchanted Snowflakes for the rest" line adds up what one of everything you don't have yet costs and shows how many Enchanted Snowflakes your account has.
+- Two new tips: how the neighborhood quests and the four daily gifts give Enchanted Snowflakes, and tree defense.
+- With HandyNotes installed, map pins for the Winter Veil hub in both neighborhoods.
+- Seven new neighborhood achievements: Tree-fense, Sockin' Around the Winter Veil Tree, That's Not For You, Season's Beatings, Candy Cane Brigade, Bells Will Be Ringing, and Master of Merry Mayhem.
+- The Foot Ball toy, and a note about the rare Puntable Rotten Little Helper and Puntable Baby Greench finds.
+
+### Changed
+- The Anniversary secret about Azeroth's Greatest Detective now says the crate clues stay on the notice board beside Alyx in Dornogal after the holiday.
+- The housing decor vendor note now says which vendors take gold and which take Enchanted Snowflakes.
+- The README and store descriptions now mention the Enchanted Snowflake total next to Tricky Treats.
+
 ## v1.6.24
 
 ### New
