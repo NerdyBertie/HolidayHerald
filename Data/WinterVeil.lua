@@ -23,6 +23,7 @@ HH.Holidays.WinterVeil = {
     },
 
     achievements = {
+        { achievement = 277,   name = "'Tis the Season" },
         { achievement = 42192, name = "Snowball Fight!" },
         { achievement = 64174, name = "Bow Go" },
         { achievement = 64175, name = "Let's Put A Bow On It" },
@@ -120,8 +121,8 @@ HH.Holidays.WinterVeil = {
         { item = 116450, name = "Warm Green Woolen Socks" },
         { item = 139300, name = "Finely-Tailored Green Holiday Hat", note = "Rare drop from hat-wearing dungeon bosses" },
         { item = 139299, name = "Finely-Tailored Red Holiday Hat",   note = "Rare drop from hat-wearing dungeon bosses" },
-        { item = 21525,  name = "Green Winter Hat", note = "Rare drop from hat-wearing dungeon bosses" },
-        { item = 21524,  name = "Red Winter Hat",   note = "Rare drop from hat-wearing dungeon bosses" },
+        { item = 21525,  name = "Green Winter Hat", note = "Heroic dungeons only, Normal won't give it: Mage-Lord Urom (Oculus, you ride drakes through it), Lord Godfrey (Shadowfang Keep), Drahga Shadowburner (Grim Batol)." },
+        { item = 21524,  name = "Red Winter Hat",   note = "Heroic dungeons only, Normal won't give it: Grand Magus Telestra (Nexus), Jedoga Shadowseeker (Ahn'Kahet), High Priestess Azil (Stonecore), Corla (Blackrock Caverns), Admiral Ripsnarl (Deadmines)." },
         { item = 210656, name = "Winter Veil Socks",                note = "2023 gift" },
         { item = 117371, name = "Miniature Winter Veil Tree",       note = "Stolen Present" },
         -- Sold by the Winter Veil vendors for Enchanted Snowflakes (checked in game, Dec 2026)
@@ -251,6 +252,19 @@ HH.Holidays.WinterVeil = {
     },
 
     moreTips = {
+        { short = "'Tis the Season: wear the real pieces, then eat the fruitcake.",
+          title = "'Tis the Season",
+          hover = {
+              "#What you need",
+              "Wear the real pieces, not transmogs: Winter Clothes made by a tailor, Winter Boots made by a leatherworker, and a Winter Hat from the old dungeons (not the Finely-Tailored hats from Legion).",
+              "Hover Transmog to see which dungeon bosses drop the hats. They drop on Heroic only.",
+              " ",
+              "#Then eat the fruitcake",
+              "Buy Graccu's Mince Meat Fruitcake from the Smokywood Pastures vendor who gives the Winter Veil quests. Horde: Kaymard Copperpinch in Orgrimmar. Alliance: Macey Jinglepocket in Ironforge.",
+              "You can also get one from the Stolen Present from the Greench daily quest, but buying is faster.",
+              "Eat it in Dalaran in Northrend, not the Legion Dalaran.",
+          } },
+
         { short = "Neighborhood quests give Enchanted Snowflakes for holiday decor.",
           title = "Enchanted Snowflakes",
           hover = {
