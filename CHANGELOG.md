@@ -1,5 +1,14 @@
 # Holiday Herald
 
+## v1.6.26
+
+### New
+- Feast of Winter Veil: The Ornament of Midnight, the housing decor from the Tiny, Fragile Gift under the Greatfather Winter tree. You get one free copy per account, then Holly and Jolli sell more for 100 gold.
+
+### Changed
+- The Winterrrgl's Pine-Powered Candy Cane Contraption mount now lists the Stolen Present from the Greench daily quest as its source.
+- The garrison quests no longer say "Group quest". Grumpus (Winter Veil) now says it scales to your level and has a lot of health, so a group helps. The Hallow's End garrison quest says a group helps.
+
 ## v1.6.25
 
 ### New
