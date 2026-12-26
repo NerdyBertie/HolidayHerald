@@ -38,7 +38,7 @@ HH.Holidays.WinterVeil = {
 
     mounts = {
         { item = 128671, name = "Minion of Grumpus", cost = "Savage Gift (Merry Supplies, very rare)" },
-        { item = 287092, name = "Winterrrgl's Pine-Powered Candy Cane Contraption", cost = "The Abominable Greench (daily quest)" },
+        { item = 287092, name = "Winterrrgl's Pine-Powered Candy Cane Contraption", cost = "Stolen Present (from the Greench daily quest)" },
     },
 
     -- Many of these come from the Stolen Present (the Greench daily) or past years' gifts
@@ -153,6 +153,7 @@ HH.Holidays.WinterVeil = {
         { item = 288014, group = "For gold", name = "Gilded Red Wrapped Gift",                  cost = "200g" },
         { item = 288003, group = "For gold", name = "Large White Winter Veil Gift",             cost = "200g" },
         { item = 288499, group = "For gold", name = "Festive Red Candle",                       cost = "100g" },
+        { item = 287093, group = "For gold", name = "The Ornament of Midnight",                  cost = "A Tiny, Fragile Gift under the Greatfather Winter tree (one per account)", note = "You only get one free copy. After you unlock it, Holly and Jolli sell more for 100g." },
         -- Sold for Enchanted Snowflakes
         { item = 288048, group = "For Enchanted Snowflakes", name = "Ornate Winter Sled",                price = 75, cost = "75 Enchanted Snowflakes" },
         { item = 265635, group = "For Enchanted Snowflakes", name = "Pristine Winter Veil Pine Tree",    price = 40, cost = "40 Enchanted Snowflakes" },
@@ -222,7 +223,7 @@ HH.Holidays.WinterVeil = {
           giver = "Greatfather Winter",
           where = "Turn in the Stolen Treats for a Smokywood Pastures Special Gift." },
 
-        { quest = 39651, group = "Your garrison (Draenor)", name = "Grumpus", giver = "Pizzle or Almie", where = "Group quest. Worth 2 Merry Supplies." },
+        { quest = 39651, group = "Your garrison (Draenor)", name = "Grumpus", giver = "Pizzle or Almie", where = "Scales to your level. Grumpus has a lot of health, so a group helps. Worth 2 Merry Supplies." },
         { quest = 39649, group = "Your garrison (Draenor)", name = "Menacing Grumplings", giver = "Pizzle or Almie" },
         { quest = 39668, group = "Your garrison (Draenor)", name = "What Horrible Presents!", giver = "Pizzle or Almie" },
         { quest = 39648, group = "Your garrison (Draenor)", name = "Where Are the Children?", giver = "Pizzle or Almie" },

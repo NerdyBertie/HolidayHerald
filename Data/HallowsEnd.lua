@@ -68,7 +68,7 @@ HH.Holidays.HallowsEnd = {
         { quest = 39716, group = "Your garrison (Draenor)", name = "Smashing Squashlings", giver = "Orukan" },
         { quest = 39720, group = "Your garrison (Draenor)", name = "Foul Fertilizer", giver = "Orukan" },
         { quest = 39721, group = "Your garrison (Draenor)", name = "Culling the Crew", giver = "Orukan" },
-        { quest = 39719, group = "Your garrison (Draenor)", name = "Mutiny on the Boneship", giver = "Orukan", where = "Group quest. Worth 2 Spooky Supplies." },
+        { quest = 39719, group = "Your garrison (Draenor)", name = "Mutiny on the Boneship", giver = "Orukan", where = "A group helps. Worth 2 Spooky Supplies." },
     },
     -- Timed events (startMinute = minutes past the hour it begins; seen Oct 21: :00 to :15)
     timedEvents = {
