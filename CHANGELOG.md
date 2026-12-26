@@ -1,5 +1,13 @@
 # Holiday Herald
 
+## v1.6.27
+
+### New
+- Feast of Winter Veil: a tip for the 'Tis the Season achievement. Wear the real clothes, boots and hat (not transmogs), buy a Graccu's Mince Meat Fruitcake from the Smokywood Pastures vendor in your capital, and eat it in Dalaran in Northrend. The tip also says the Stolen Present can hold one. The achievement is on the card too.
+
+### Changed
+- The Red and Green Winter Hats now list the Heroic dungeon bosses that drop them. They don't drop on Normal.
+
 ## v1.6.26
 
 ### New
